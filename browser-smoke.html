@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MONTYPICK Browser Smoke Test</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 24px;
+      color: #14324b;
+    }
+
+    iframe {
+      width: 1440px;
+      height: 2400px;
+      border: 1px solid #ccd6df;
+    }
+
+    pre {
+      white-space: pre-wrap;
+      background: #f4f7fa;
+      border: 1px solid #d6dce3;
+      border-radius: 12px;
+      padding: 16px;
+    }
+  </style>
+</head>
+<body>
+  <h1>MONTYPICK Browser Smoke Test</h1>
+  <pre id="results">Running...</pre>
+  <iframe id="app-frame" src="index.html" title="MONTYPICK app"></iframe>
+
+  <script>
+    const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
+    function click(node) {
+      if (!node) {
+        throw new Error('Missing node to click');
+      }
+      node.dispatchEvent(new MouseEvent('click', { bubbles: true, cancelable: true, view: window }));
+    }
+
+    async function run() {
+      const frame = document.getElementById('app-frame');
+      await new Promise((resolve) => frame.addEventListener('load', resolve, { once: true }));
+      await sleep(1200);
+
+      const doc = frame.contentWindow.document;
+      const results = [];
+
+      const businessCard = doc.querySelector('.business-card');
+      click(businessCard);
+      await sleep(250);
+      results.push(`business selected: ${businessCard.getAttribute('aria-pressed')}`);
+      results.push(`step-1-next disabled: ${doc.getElementById('step-1-next').disabled}`);
+
+      click(doc.getElementById('step-1-next'));
+      await sleep(350);
+      results.push(`step-2 hidden: ${doc.getElementById('step-2').classList.contains('hidden')}`);
+
+      click(doc.querySelector('.area-chip[data-zone="downtown"]'));
+      await sleep(250);
+      click(doc.getElementById('pick-benchmark-btn'));
+      await sleep(200);
+      click(doc.querySelector('.area-chip[data-zone="midtown"]'));
+      await sleep(250);
+      results.push(`step-2-next disabled: ${doc.getElementById('step-2-next').disabled}`);
+
+      click(doc.getElementById('step-2-next'));
+      await sleep(800);
+      results.push(`step-3 hidden: ${doc.getElementById('step-3').classList.contains('hidden')}`);
+      results.push(`winner title: ${doc.getElementById('winner-title').textContent.trim()}`);
+
+      click(doc.getElementById('result-swap-btn'));
+      await sleep(500);
+      results.push(`reverse status hidden: ${doc.getElementById('reverse-status').classList.contains('hidden')}`);
+      results.push(`reverse status text: ${doc.getElementById('reverse-status').textContent.trim()}`);
+
+      document.getElementById('results').textContent = results.join('\n');
+    }
+
+    run().catch((error) => {
+      document.getElementById('results').textContent = `Smoke test failed:\n${error.stack || error.message}`;
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,569 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MONTYPICK | Montgomery Area Comparison</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700;800&family=Source+Serif+4:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero-banner">
+      <div class="hero-copy">
+        <div class="eyebrow">MONTYPICK</div>
+        <h1>Find the Montgomery area that fits your business best.</h1>
+        <p class="hero-subtitle">Choose your business type, compare two Montgomery areas, and get one clear location recommendation grounded in official city data.</p>
+        <div class="hero-proof-grid" aria-label="What the product gives you">
+          <div class="hero-proof-card">
+            <strong>6</strong>
+            <span>Montgomery areas</span>
+          </div>
+          <div class="hero-proof-card">
+            <strong>3</strong>
+            <span>guided steps</span>
+          </div>
+          <div class="hero-proof-card">
+            <strong>1</strong>
+            <span>side-by-side answer</span>
+          </div>
+        </div>
+        <div class="hero-actions">
+          <button id="hero-start" class="primary-btn" type="button" aria-label="Start the MONTYPICK guide">Start here</button>
+          <span class="hero-note">Built from official city data, explained in plain language.</span>
+        </div>
+        <div class="hero-data-strip" aria-label="Data status">
+          <span id="data-mode-badge" class="data-mode-badge is-loading" aria-label="Loading data source"></span>
+          <span id="data-updated-text" class="data-status-copy is-loading" aria-label="Loading source timing"></span>
+          <a id="data-portal-link" class="data-status-link" href="https://opendata.montgomeryal.gov/" target="_blank" rel="noreferrer">Official city source</a>
+        </div>
+      </div>
+      <div class="hero-side-panel">
+        <div class="hero-side-top">
+          <div class="hero-side-kicker">Why people use it</div>
+          <ul class="hero-checklist">
+            <li>Turns public city data into a simple location decision</li>
+            <li>Shows what each area gains and gives up</li>
+            <li>Highlights recent neighborhood changes that matter</li>
+            <li>Points to the checks to make before you sign a lease</li>
+          </ul>
+        </div>
+        <div class="hero-illustration-wrap">
+          <img class="hero-illustration" src="assets/hero-capitol-illustration.svg" alt="Illustration of the Alabama State Capitol with map markers and data lines" />
+        </div>
+      </div>
+    </header>
+
+    <section class="progress-strip" aria-label="How it works">
+      <button id="nav-step-1" class="progress-pill is-active" type="button"><span>1</span> Pick your business</button>
+      <button id="nav-step-2" class="progress-pill" type="button" disabled><span>2</span> Choose two areas</button>
+      <button id="nav-step-3" class="progress-pill" type="button" disabled><span>3</span> See the recommendation</button>
+    </section>
+
+    <main class="wizard-main">
+      <section id="step-1" class="guide-card guide-card-step guide-card-step-1">
+        <div class="section-head">
+          <div class="step-dot">1</div>
+          <div>
+            <div class="section-kicker">Step 1</div>
+            <h2>Pick your business</h2>
+            <p>Choose the option that best matches your plan. MONTYPICK changes the scoring model so a cafe is not judged like a daycare, salon, or office.</p>
+          </div>
+        </div>
+
+        <div class="step-hero step-hero-primary">
+          <div class="step-hero-copy step-hero-copy-dark">
+            <div class="step-hero-kicker">What you will get</div>
+            <ul class="step-hero-list">
+              <li>A shortlist-ready area recommendation</li>
+              <li>A 100-point score for both areas</li>
+              <li>Evidence that supports the result</li>
+              <li>Practical checks before you commit</li>
+            </ul>
+            <div class="step-hero-pills">
+              <span>1 business</span>
+              <span>2 areas</span>
+              <span>1 clear answer</span>
+            </div>
+          </div>
+          <div class="step-hero-media step-hero-media-photo">
+            <img src="assets/step-1-business.png" alt="Phone screen showing business categories for a new Montgomery business" />
+          </div>
+        </div>
+
+        <div class="coach-box">
+          <strong>Helpful tip</strong>
+          <p id="business-help">A cafe and a daycare should not be judged the same way. Choose the type that feels closest to your real plan.</p>
+        </div>
+
+        <div id="business-grid" class="business-grid" aria-label="Business types"></div>
+
+        <div class="section-actions single-right">
+          <button id="step-1-next" class="primary-btn" type="button" disabled aria-label="Continue to area comparison">Next: choose areas</button>
+        </div>
+
+        <section class="guide-card footer-card footer-card-inline">
+          <div class="section-head compact-head">
+            <div class="step-dot step-dot-soft">i</div>
+            <div>
+              <div class="section-kicker">About the recommendation</div>
+              <h2>Where the recommendation comes from</h2>
+              <p>The experience stays simple, while the recommendation remains grounded in official Montgomery data.</p>
+            </div>
+          </div>
+
+          <div class="method-pill-row" aria-label="How the recommendation works">
+            <div class="method-pill">
+              <strong>Official city data</strong>
+              <span>Built from the City of Montgomery open data portal.</span>
+            </div>
+            <div class="method-pill">
+              <strong>Business-specific weights</strong>
+              <span>The score changes depending on the business you choose.</span>
+            </div>
+            <div class="method-pill">
+              <strong>Decision support</strong>
+              <span>Useful for comparing options, not a guarantee of success.</span>
+            </div>
+          </div>
+
+          <details class="data-details">
+            <summary>See the public data behind the recommendation</summary>
+            <p id="data-footnote"></p>
+            <div id="source-list" class="source-list"></div>
+          </details>
+        </section>
+      </section>
+
+      <section id="step-2" class="guide-card guide-card-step guide-card-step-2 hidden" aria-hidden="true">
+        <div class="section-head">
+          <div class="step-dot">2</div>
+          <div>
+            <div class="section-kicker">Step 2</div>
+            <h2>Choose the areas you want to compare</h2>
+            <p>Start with the area you are seriously considering, then choose the right benchmark to test whether it really holds up.</p>
+          </div>
+        </div>
+
+        <div class="step-hero step-hero-soft">
+          <div class="step-hero-copy">
+            <div class="step-hero-kicker">Choose your benchmark</div>
+            <p class="step-hero-text">Start with the area you are seriously considering. Then decide whether to compare it with another area you pick, the citywide baseline, or the strongest current option.</p>
+            <div class="step-hero-stats">
+              <div>
+                <strong>6</strong>
+                <span>Montgomery areas</span>
+              </div>
+              <div>
+                <strong>3</strong>
+                <span>benchmark options</span>
+              </div>
+              <div>
+                <strong>1</strong>
+                <span>clearer decision</span>
+              </div>
+            </div>
+          </div>
+          <div class="step-hero-media step-hero-media-photo">
+            <img src="assets/step-2-areas.png" alt="Laptop showing two Montgomery areas selected on a city map" />
+          </div>
+        </div>
+
+        <div class="step-grid">
+          <div class="map-panel">
+            <div class="map-toolbar">
+              <div class="toggle-group" role="group" aria-label="Area selection mode">
+                <button id="pick-candidate-btn" class="choice-toggle is-active" type="button" aria-label="Set the main area you want to test" aria-pressed="true">Main area</button>
+                <button id="pick-benchmark-btn" class="choice-toggle" type="button" aria-label="Set the area you want to compare against" aria-pressed="false">Compare against</button>
+              </div>
+              <button id="swap-btn" class="ghost-btn" type="button" disabled aria-label="Flip the comparison so the other area becomes the main focus">Flip the view</button>
+            </div>
+
+            <p id="swap-hint" class="swap-hint">After you pick both areas, you can flip the view and read the same matchup from the other area's side.</p>
+            <div class="area-flow-guide" aria-label="Area selection guide">
+              <div class="area-flow-card">
+                <span class="area-flow-step">1</span>
+                <div>
+                  <strong>Pick your main area</strong>
+                  <p>Start with the Montgomery area you are seriously considering for your business.</p>
+                </div>
+              </div>
+              <div class="area-flow-card">
+                <span class="area-flow-step">2</span>
+                <div>
+                  <strong>Pick what to compare it with</strong>
+                  <p>Choose another area, the city average, or the strongest alternative.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="quick-modes">
+              <span class="mode-label">Choose your benchmark path</span>
+              <div class="mode-buttons" role="group" aria-label="Comparison mode">
+                <button class="benchmark-mode is-active" data-mode="manual" type="button" aria-pressed="true">Pick a second area</button>
+                <button class="benchmark-mode" data-mode="average" type="button" aria-pressed="false">Use city average</button>
+                <button class="benchmark-mode" data-mode="best" type="button" aria-pressed="false">Use strongest area</button>
+              </div>
+              <div class="mode-explainer" aria-live="polite">
+                <strong id="mode-explainer-title">Pick a second area</strong>
+                <p id="mode-explainer-copy">Use this when you already have two Montgomery areas in mind. Benefit: you get the clearest side-by-side comparison.</p>
+              </div>
+            </div>
+
+            <p id="map-instruction" class="map-instruction">Click an area marker or area card to choose your <strong>main area</strong>.</p>
+            <p id="map-keyboard-help" class="support-copy">You can use the map buttons or the area list below. Both work well with keyboard, mouse, and touch.</p>
+
+            <div class="map-stage locator-map" aria-label="Montgomery locator map">
+              <div class="locator-head">
+                <div>
+                  <strong>Montgomery locator map</strong>
+                  <p>Reference map for the six project areas. The comparison itself is driven by official city signals.</p>
+                </div>
+                <span class="locator-note">No area boundaries implied</span>
+              </div>
+              <svg id="locator-outline" class="locator-outline" viewBox="0 0 640 360" role="img" aria-label="City of Montgomery outline with area markers"></svg>
+              <div class="locator-grid-lines" aria-hidden="true"></div>
+              <button class="map-hotspot zone-button" data-zone="west-montgomery" style="--x: 25%; --y: 35%;" type="button" aria-label="Select West Montgomery from the map" aria-pressed="false">West Montgomery</button>
+              <button class="map-hotspot zone-button" data-zone="downtown" style="--x: 39%; --y: 51%;" type="button" aria-label="Select Downtown from the map" aria-pressed="false">Downtown</button>
+              <button class="map-hotspot zone-button" data-zone="midtown" style="--x: 62%; --y: 46%;" type="button" aria-label="Select Midtown from the map" aria-pressed="false">Midtown</button>
+              <button class="map-hotspot zone-button" data-zone="eastchase" style="--x: 78%; --y: 44%;" type="button" aria-label="Select EastChase from the map" aria-pressed="false">EastChase</button>
+              <button class="map-hotspot zone-button" data-zone="cloverdale" style="--x: 42%; --y: 73%;" type="button" aria-label="Select Cloverdale from the map" aria-pressed="false">Cloverdale</button>
+              <button class="map-hotspot zone-button" data-zone="garden-district" style="--x: 49%; --y: 82%;" type="button" aria-label="Select Garden District from the map" aria-pressed="false">Garden District</button>
+            </div>
+            <div class="locator-footer">
+              <div class="locator-legend" aria-label="Map legend">
+                <span class="locator-legend-chip"><span class="locator-legend-dot candidate"></span>Main area</span>
+                <span class="locator-legend-chip"><span class="locator-legend-dot benchmark"></span>Compare against</span>
+              </div>
+              <div class="locator-caption">Reference positions only. Unselected markers stay neutral, and the comparison is driven by official city signals rather than implied neighborhood boundaries.</div>
+            </div>
+
+            <div class="area-chip-panel" aria-labelledby="area-chip-title">
+              <div id="area-chip-title" class="area-chip-title">Select from the list</div>
+              <p class="area-picker-help">Each selected card will show its role clearly, so you can always tell which area is the focus and which one is the comparison.</p>
+              <div class="area-chip-grid">
+                <button class="area-chip zone-button" data-zone="west-montgomery" type="button" aria-label="Select West Montgomery from the list" aria-pressed="false">West Montgomery</button>
+                <button class="area-chip zone-button" data-zone="downtown" type="button" aria-label="Select Downtown from the list" aria-pressed="false">Downtown</button>
+                <button class="area-chip zone-button" data-zone="midtown" type="button" aria-label="Select Midtown from the list" aria-pressed="false">Midtown</button>
+                <button class="area-chip zone-button" data-zone="eastchase" type="button" aria-label="Select EastChase from the list" aria-pressed="false">EastChase</button>
+                <button class="area-chip zone-button" data-zone="cloverdale" type="button" aria-label="Select Cloverdale from the list" aria-pressed="false">Cloverdale</button>
+                <button class="area-chip zone-button" data-zone="garden-district" type="button" aria-label="Select Garden District from the list" aria-pressed="false">Garden District</button>
+              </div>
+            </div>
+          </div>
+
+            <aside class="selection-panel">
+              <div class="selection-card selection-card-a">
+                <div class="selection-label">Main area</div>
+                <div id="candidate-name" class="selection-name">Not selected yet</div>
+                <p id="candidate-tag" class="selection-copy">Pick the area you want to test first.</p>
+              </div>
+              <div class="selection-card selection-card-b">
+                <div class="selection-label">Comparison side</div>
+                <div id="benchmark-name" class="selection-name">Not selected yet</div>
+                <p id="benchmark-tag" class="selection-copy">Choose another area or let MONTYPICK build the comparison automatically.</p>
+              </div>
+
+              <div class="coach-box coach-box-soft">
+                <strong>What MONTYPICK is checking</strong>
+                <p id="selection-help">MONTYPICK compares local demand, growth signals, operating conditions, and business fit to show which area gives you the stronger starting point.</p>
+              </div>
+
+            <div class="mini-facts">
+              <div>
+                <span>Business type</span>
+                <strong id="sidebar-business">Not selected</strong>
+              </div>
+              <div>
+                <span>Top things that matter</span>
+                <strong id="sidebar-drivers">Will appear here</strong>
+              </div>
+              <div>
+                <span>Source timing</span>
+                <strong id="sidebar-date" class="is-loading" aria-label="Loading source timing"></strong>
+              </div>
+              <div>
+                <span>Data source</span>
+                <strong id="sidebar-trend" class="is-loading" aria-label="Loading data source"></strong>
+              </div>
+            </div>
+
+            <div id="selection-evidence" class="selection-evidence" aria-live="polite"></div>
+          </aside>
+        </div>
+
+        <div class="section-actions">
+          <button id="step-2-back" class="secondary-btn" type="button" aria-label="Go back to business selection">Back</button>
+          <button id="step-2-next" class="primary-btn" type="button" disabled aria-label="Compare the selected areas">See the comparison</button>
+        </div>
+      </section>
+
+      <section id="step-3" class="guide-card guide-card-step guide-card-step-3 hidden" aria-hidden="true">
+        <div class="section-head">
+          <div class="step-dot">3</div>
+          <div>
+            <div class="section-kicker">Step 3</div>
+            <h2>See which area gives you the stronger start</h2>
+            <p>MONTYPICK turns raw local signals into one practical read: where the case is strongest, where the tradeoff sits, and what to validate before you spend money.</p>
+          </div>
+        </div>
+
+        <div class="step-hero step-hero-contrast">
+          <div class="step-hero-copy step-hero-copy-light">
+            <div class="step-hero-kicker">What this result shows</div>
+            <ul class="step-hero-list compact">
+              <li>Which area gives you the stronger opening position</li>
+              <li>Which signals and visuals are actually driving the result</li>
+              <li>What you should still validate before spending</li>
+            </ul>
+            <div class="step-hero-pills light">
+              <span>Score out of 100</span>
+              <span>Charts + reasons</span>
+              <span>Next steps</span>
+            </div>
+          </div>
+          <div class="step-hero-media step-hero-media-photo">
+            <img src="assets/step-3-results.png" alt="Business owner reviewing a side by side recommendation on a desktop screen" />
+          </div>
+        </div>
+
+        <div class="result-top-grid">
+          <section class="recommendation-card" aria-live="polite">
+            <div class="result-meta-row">
+              <div id="winner-badge" class="result-badge">Recommendation</div>
+              <div id="reverse-status" class="perspective-badge hidden">Reverse comparison active</div>
+            </div>
+            <p id="comparison-question" class="comparison-question">Choose two areas first to frame the right comparison question.</p>
+            <h3 id="winner-title">Choose two areas first</h3>
+            <p id="winner-summary">Your decision read will appear here after the comparison runs.</p>
+            <div id="winner-tags" class="result-tags"></div>
+            <div id="result-tradeoff" class="result-tradeoff">Tradeoffs between the two areas will appear here after the comparison runs.</div>
+            <div class="recommendation-actions">
+              <button id="result-swap-btn" class="ghost-btn small" type="button" disabled aria-label="View the comparison from the opposite area perspective">See the other area's case</button>
+            </div>
+            <p id="result-swap-note" class="swap-note">Reverse comparison keeps the evidence fixed, but switches the decision lens.</p>
+          </section>
+
+          <section class="snapshot-card" aria-live="polite">
+            <div class="snapshot-label">Quick view</div>
+              <div class="snapshot-score-circle">
+              <span id="snapshot-gap">--</span>
+              <small>point spread</small>
+            </div>
+            <h3 id="snapshot-area">No comparison yet</h3>
+            <p id="snapshot-brief">Run the comparison to see which area leads.</p>
+            <div class="snapshot-grid">
+              <div>
+                <span>Business</span>
+                <strong id="snapshot-business">Not selected</strong>
+              </div>
+              <div>
+                <span>Compare mode</span>
+                <strong id="snapshot-benchmark-mode">Second area you picked</strong>
+              </div>
+              <div class="wide">
+                <span>Main drivers</span>
+                <strong id="snapshot-drivers">They will appear here</strong>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <div class="score-summary-grid">
+          <div class="score-card score-card-a">
+            <div id="candidate-score-role" class="score-card-label">Candidate area</div>
+            <div id="candidate-score-name" class="score-card-name">--</div>
+            <div id="candidate-total" class="score-card-total">--</div>
+            <div id="candidate-score-label" class="score-card-caption">--</div>
+            <p id="candidate-score-note" class="score-card-note">--</p>
+          </div>
+          <div class="score-bridge" aria-live="polite">
+            <div class="score-bridge-label">Separation in this comparison</div>
+            <strong id="score-bridge-gap">--</strong>
+            <p id="score-bridge-caption">Run the comparison to see how much separation there is between the two areas.</p>
+          </div>
+          <div class="score-card score-card-b">
+            <div id="benchmark-score-role" class="score-card-label">Benchmark area</div>
+            <div id="benchmark-score-name" class="score-card-name">--</div>
+            <div id="benchmark-total" class="score-card-total">--</div>
+            <div id="benchmark-score-label" class="score-card-caption">--</div>
+            <p id="benchmark-score-note" class="score-card-note">--</p>
+          </div>
+        </div>
+
+        <section class="score-explainer" aria-labelledby="score-explainer-title">
+          <div class="board-head board-head-tight">
+            <div>
+              <div class="section-kicker">Read the score</div>
+              <h3 id="score-explainer-title">How to read the scores</h3>
+            </div>
+            <div class="metric-legend" aria-label="Comparison legend">
+              <span class="legend-chip"><span class="legend-swatch candidate"></span><span id="candidate-legend-label">Candidate area</span></span>
+              <span class="legend-chip"><span class="legend-swatch benchmark"></span><span id="benchmark-legend-label">Benchmark area</span></span>
+            </div>
+          </div>
+          <p class="support-copy">This is not a school grade or a city average. It is a 0-100 fit score built from five local signals, weighted for the business type you chose.</p>
+          <div class="score-band-grid">
+            <div class="score-band"><strong>80-100</strong><span>Strong fit to launch</span></div>
+            <div class="score-band"><strong>65-79</strong><span>Good potential</span></div>
+            <div class="score-band"><strong>50-64</strong><span>Mixed case</span></div>
+            <div class="score-band"><strong>0-49</strong><span>Higher-risk choice</span></div>
+          </div>
+          <p id="score-gap-note" class="score-gap-note">Run a comparison to see how meaningful the separation is between the two options.</p>
+          <div class="score-model-grid">
+            <article class="score-model-card">
+              <div class="score-model-head">
+                <div>
+                  <div class="section-kicker">Scoring model</div>
+                  <h4>How this business is weighted</h4>
+                </div>
+                <div id="score-model-business" class="score-model-business">Choose a business first</div>
+              </div>
+              <div id="signal-weight-bar" class="signal-weight-bar" aria-label="Weighting of the five decision signals"></div>
+            </article>
+            <article class="score-model-card">
+              <div class="score-model-head">
+                <div>
+                  <div class="section-kicker">Five signals</div>
+                  <h4>What goes into the score</h4>
+                </div>
+                <div class="score-model-note">The same five signals are used every time. The business type changes how much each one matters.</div>
+              </div>
+              <div id="signal-pillars" class="signal-pillars"></div>
+            </article>
+          </div>
+        </section>
+
+        <details class="quick-tutorial" aria-labelledby="quick-tutorial-title">
+          <summary class="quick-tutorial-summary">
+            <div class="quick-tutorial-summary-copy">
+              <span class="quick-tutorial-tag">Quick Tutorial</span>
+              <strong id="quick-tutorial-title">How to use this tool well</strong>
+              <small>Optional guide for first-time users</small>
+            </div>
+            <span class="quick-tutorial-chevron" aria-hidden="true"></span>
+          </summary>
+          <div class="quick-tutorial-body">
+            <p class="support-copy">Use this guide when you want a faster way to get useful comparisons from the tool.</p>
+            <div class="quick-tutorial-grid">
+              <article class="quick-tutorial-item">
+                <h4>Start with a real business case</h4>
+                <p>Pick the business type that is closest to the concept you would actually launch. The more realistic the choice, the more useful the comparison becomes.</p>
+              </article>
+              <article class="quick-tutorial-item">
+                <h4>Compare on purpose</h4>
+                <p>Put your strongest candidate area on one side, then use the other side to test it against another option or a reference point.</p>
+              </article>
+              <article class="quick-tutorial-item">
+                <h4>Look at the distance, not only the winner</h4>
+                <p>A result is more convincing when the gap is clear. If the scores stay close, the final decision may depend on details outside the model.</p>
+              </article>
+              <article class="quick-tutorial-item">
+                <h4>Read the tradeoffs</h4>
+                <p>Use the result breakdown to understand where one area pulls ahead and where another still has a case.</p>
+              </article>
+              <article class="quick-tutorial-item">
+                <h4>Use the recommendation as a filter</h4>
+                <p>Treat the output as a strong first-pass decision aid, then validate the shortlist with real-world factors such as site conditions, lease terms, and local competition.</p>
+              </article>
+            </div>
+            <p class="quick-tutorial-footnote">Try more than one comparison path if your concept could work in different types of locations.</p>
+          </div>
+        </details>
+
+        <div id="score-grid" class="metric-grid"></div>
+        <section class="visual-board">
+          <article class="visual-card visual-card-radar">
+            <div class="board-head">
+              <div>
+                <div class="section-kicker">Visual read</div>
+                <h3>Decision fingerprint</h3>
+              </div>
+              <div class="board-note">One graphic to see where each area is strong, weak, and unbalanced.</div>
+            </div>
+            <div class="decision-fingerprint">
+              <svg id="decision-radar" class="decision-radar" viewBox="0 0 620 380" role="img" aria-label="Decision fingerprint comparing the two areas"></svg>
+              <div id="fingerprint-legend" class="fingerprint-legend"></div>
+            </div>
+          </article>
+
+          <article class="visual-card visual-card-story">
+            <div class="board-head">
+              <div>
+                <div class="section-kicker">At a glance</div>
+                <h3>Decision story</h3>
+              </div>
+              <div class="board-note">Five visual cards explain the lens, the lead, the biggest separation, the latest shift, and what would need to change.</div>
+            </div>
+            <div id="visual-story-grid" class="visual-story-grid"></div>
+          </article>
+        </section>
+
+        <section class="evidence-board evidence-board-highlight">
+          <div class="board-head">
+            <h3>Decision evidence</h3>
+            <p>These local signals help explain why one area reads stronger than the other.</p>
+          </div>
+          <div id="evidence-grid" class="evidence-grid"></div>
+        </section>
+
+        <div class="bottom-grid">
+          <section class="why-card why-card-premium">
+            <h3>What this result really means</h3>
+            <div id="why-insights" class="insight-stack"></div>
+          </section>
+
+          <section class="next-card next-card-premium">
+            <h3>Checks before you commit</h3>
+            <div id="next-steps"></div>
+            <div id="improvement-box" class="improvement-box"></div>
+          </section>
+        </div>
+
+        <div class="bottom-grid">
+          <section class="trend-card trend-card-premium">
+            <h3>What is changing in this area?</h3>
+            <p id="trend-summary" class="support-copy">Recent changes will appear here after the comparison runs.</p>
+            <div id="trend-grid" class="trend-grid"></div>
+          </section>
+
+          <section class="chat-card chat-card-premium">
+            <h3>Ask MONTYPICK</h3>
+            <p class="support-copy">Ask simple questions like &ldquo;Why did this area win?&rdquo; or &ldquo;What should I check next?&rdquo;</p>
+            <div id="chat-log" class="chat-log" role="log" aria-live="polite" aria-label="MONTYPICK answers"></div>
+            <div class="chat-quick-actions">
+              <button class="quick-question" type="button" data-question="Why did this area win?">Why did this area win?</button>
+              <button class="quick-question" type="button" data-question="What changed recently?">What changed recently?</button>
+              <button class="quick-question" type="button" data-question="What should I check next?">What should I check next?</button>
+            </div>
+            <div class="chat-compose">
+              <input id="chat-input" type="text" placeholder="Type your question" aria-label="Type a question for MONTYPICK" />
+              <button id="send-chat" class="primary-btn small" type="button" aria-label="Send question to MONTYPICK">Ask</button>
+            </div>
+          </section>
+        </div>
+
+        <div class="section-actions">
+          <button id="step-3-back" class="secondary-btn" type="button" aria-label="Go back to area comparison">Back</button>
+          <button id="start-over" class="ghost-btn large" type="button" aria-label="Start the guide over from the beginning">Start over</button>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="data/montgomery-data.js"></script>
+  <script src="city-data-service.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+

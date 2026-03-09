@@ -1,0 +1,205 @@
+﻿{
+    "type":  "FeatureCollection",
+    "name":  "montgomery_districts",
+    "portal_url":  "https://opendata.montgomeryal.gov/",
+    "features":  [
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "key":  "west-montgomery",
+                                            "name":  "West Montgomery",
+                                            "source":  "Simplified district polygons derived for the business comparison UI"
+                                        },
+                         "geometry":  {
+                                          "type":  "Polygon",
+                                          "coordinates":  [
+                                                              [
+                                                                  -86.395,
+                                                                  32.295
+                                                              ],
+                                                              [
+                                                                  -86.318,
+                                                                  32.295
+                                                              ],
+                                                              [
+                                                                  -86.318,
+                                                                  32.379
+                                                              ],
+                                                              [
+                                                                  -86.395,
+                                                                  32.379
+                                                              ],
+                                                              [
+                                                                  -86.395,
+                                                                  32.295
+                                                              ]
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "key":  "downtown",
+                                            "name":  "Downtown",
+                                            "source":  "Simplified district polygons derived for the business comparison UI"
+                                        },
+                         "geometry":  {
+                                          "type":  "Polygon",
+                                          "coordinates":  [
+                                                              [
+                                                                  -86.319,
+                                                                  32.359
+                                                              ],
+                                                              [
+                                                                  -86.287,
+                                                                  32.359
+                                                              ],
+                                                              [
+                                                                  -86.287,
+                                                                  32.389
+                                                              ],
+                                                              [
+                                                                  -86.319,
+                                                                  32.389
+                                                              ],
+                                                              [
+                                                                  -86.319,
+                                                                  32.359
+                                                              ]
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "key":  "midtown",
+                                            "name":  "Midtown",
+                                            "source":  "Simplified district polygons derived for the business comparison UI"
+                                        },
+                         "geometry":  {
+                                          "type":  "Polygon",
+                                          "coordinates":  [
+                                                              [
+                                                                  -86.292,
+                                                                  32.344
+                                                              ],
+                                                              [
+                                                                  -86.215,
+                                                                  32.344
+                                                              ],
+                                                              [
+                                                                  -86.215,
+                                                                  32.393
+                                                              ],
+                                                              [
+                                                                  -86.292,
+                                                                  32.393
+                                                              ],
+                                                              [
+                                                                  -86.292,
+                                                                  32.344
+                                                              ]
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "key":  "eastchase",
+                                            "name":  "EastChase",
+                                            "source":  "Simplified district polygons derived for the business comparison UI"
+                                        },
+                         "geometry":  {
+                                          "type":  "Polygon",
+                                          "coordinates":  [
+                                                              [
+                                                                  -86.205,
+                                                                  32.333
+                                                              ],
+                                                              [
+                                                                  -86.128,
+                                                                  32.333
+                                                              ],
+                                                              [
+                                                                  -86.128,
+                                                                  32.377
+                                                              ],
+                                                              [
+                                                                  -86.205,
+                                                                  32.377
+                                                              ],
+                                                              [
+                                                                  -86.205,
+                                                                  32.333
+                                                              ]
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "key":  "cloverdale",
+                                            "name":  "Cloverdale",
+                                            "source":  "Simplified district polygons derived for the business comparison UI"
+                                        },
+                         "geometry":  {
+                                          "type":  "Polygon",
+                                          "coordinates":  [
+                                                              [
+                                                                  -86.301,
+                                                                  32.347
+                                                              ],
+                                                              [
+                                                                  -86.272,
+                                                                  32.347
+                                                              ],
+                                                              [
+                                                                  -86.272,
+                                                                  32.366
+                                                              ],
+                                                              [
+                                                                  -86.301,
+                                                                  32.366
+                                                              ],
+                                                              [
+                                                                  -86.301,
+                                                                  32.347
+                                                              ]
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "key":  "garden-district",
+                                            "name":  "Garden District",
+                                            "source":  "Simplified district polygons derived for the business comparison UI"
+                                        },
+                         "geometry":  {
+                                          "type":  "Polygon",
+                                          "coordinates":  [
+                                                              [
+                                                                  -86.304,
+                                                                  32.327
+                                                              ],
+                                                              [
+                                                                  -86.266,
+                                                                  32.327
+                                                              ],
+                                                              [
+                                                                  -86.266,
+                                                                  32.352
+                                                              ],
+                                                              [
+                                                                  -86.304,
+                                                                  32.352
+                                                              ],
+                                                              [
+                                                                  -86.304,
+                                                                  32.327
+                                                              ]
+                                                          ]
+                                      }
+                     }
+                 ]
+}

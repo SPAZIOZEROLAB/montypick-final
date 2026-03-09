@@ -1,0 +1,148 @@
+﻿{
+    "dataset_name":  "Traffic Engineering Key Performance Indicators",
+    "source_url":  "https://opendata.montgomeryal.gov/",
+    "fields_used":  [
+                        "Month",
+                        "Miles_of_Roadway_Markings_Insta",
+                        "Previous_Year___Miles_of_Roadwa",
+                        "New_Traffic_Signs_Installed",
+                        "Traffic_Signs_Replaced",
+                        "Traffic_Signs_Repaired",
+                        "Street_Light_Fixtures_Repaired"
+                    ],
+    "how_it_affects_scoring":  "Used as a city-services and development-momentum proxy when a building-permits file is not part of the attached dataset bundle.",
+    "records":  [
+                    {
+                        "month":  "01 - OCT",
+                        "roadwayMarkingsMiles":  8.72,
+                        "previousYearRoadwayMarkingsMiles":  0.56,
+                        "newTrafficSignsInstalled":  9,
+                        "trafficSignsReplaced":  77,
+                        "trafficSignsRepaired":  45,
+                        "trafficSignalsInspected":  32,
+                        "streetLightFixturesRepaired":  34,
+                        "signalTimingsChanged":  4
+                    },
+                    {
+                        "month":  "02 - NOV",
+                        "roadwayMarkingsMiles":  3.93,
+                        "previousYearRoadwayMarkingsMiles":  8.09,
+                        "newTrafficSignsInstalled":  1,
+                        "trafficSignsReplaced":  51,
+                        "trafficSignsRepaired":  41,
+                        "trafficSignalsInspected":  13,
+                        "streetLightFixturesRepaired":  13,
+                        "signalTimingsChanged":  2
+                    },
+                    {
+                        "month":  "03 - DEC",
+                        "roadwayMarkingsMiles":  5.79,
+                        "previousYearRoadwayMarkingsMiles":  4.66,
+                        "newTrafficSignsInstalled":  23,
+                        "trafficSignsReplaced":  52,
+                        "trafficSignsRepaired":  45,
+                        "trafficSignalsInspected":  2,
+                        "streetLightFixturesRepaired":  17,
+                        "signalTimingsChanged":  0
+                    },
+                    {
+                        "month":  "04 - JAN",
+                        "roadwayMarkingsMiles":  4.12,
+                        "previousYearRoadwayMarkingsMiles":  1.5,
+                        "newTrafficSignsInstalled":  5,
+                        "trafficSignsReplaced":  86,
+                        "trafficSignsRepaired":  101,
+                        "trafficSignalsInspected":  21,
+                        "streetLightFixturesRepaired":  6,
+                        "signalTimingsChanged":  1
+                    },
+                    {
+                        "month":  "05 - FEB",
+                        "roadwayMarkingsMiles":  1.44,
+                        "previousYearRoadwayMarkingsMiles":  2.46,
+                        "newTrafficSignsInstalled":  22,
+                        "trafficSignsReplaced":  70,
+                        "trafficSignsRepaired":  44,
+                        "trafficSignalsInspected":  34,
+                        "streetLightFixturesRepaired":  18,
+                        "signalTimingsChanged":  2
+                    },
+                    {
+                        "month":  "06 - MAR",
+                        "roadwayMarkingsMiles":  3.3,
+                        "previousYearRoadwayMarkingsMiles":  6.6,
+                        "newTrafficSignsInstalled":  24,
+                        "trafficSignsReplaced":  91,
+                        "trafficSignsRepaired":  57,
+                        "trafficSignalsInspected":  15,
+                        "streetLightFixturesRepaired":  44,
+                        "signalTimingsChanged":  1
+                    },
+                    {
+                        "month":  "07 - APR",
+                        "roadwayMarkingsMiles":  8.24,
+                        "previousYearRoadwayMarkingsMiles":  11.22,
+                        "newTrafficSignsInstalled":  26,
+                        "trafficSignsReplaced":  152,
+                        "trafficSignsRepaired":  25,
+                        "trafficSignalsInspected":  24,
+                        "streetLightFixturesRepaired":  25,
+                        "signalTimingsChanged":  0
+                    },
+                    {
+                        "month":  "08 - MAY",
+                        "roadwayMarkingsMiles":  6.44,
+                        "previousYearRoadwayMarkingsMiles":  1.88,
+                        "newTrafficSignsInstalled":  10,
+                        "trafficSignsReplaced":  41,
+                        "trafficSignsRepaired":  24,
+                        "trafficSignalsInspected":  30,
+                        "streetLightFixturesRepaired":  17,
+                        "signalTimingsChanged":  1
+                    },
+                    {
+                        "month":  "09 - JUN",
+                        "roadwayMarkingsMiles":  0,
+                        "previousYearRoadwayMarkingsMiles":  8.26,
+                        "newTrafficSignsInstalled":  0,
+                        "trafficSignsReplaced":  0,
+                        "trafficSignsRepaired":  0,
+                        "trafficSignalsInspected":  0,
+                        "streetLightFixturesRepaired":  0,
+                        "signalTimingsChanged":  0
+                    },
+                    {
+                        "month":  "10 - JUL",
+                        "roadwayMarkingsMiles":  0,
+                        "previousYearRoadwayMarkingsMiles":  8.17,
+                        "newTrafficSignsInstalled":  0,
+                        "trafficSignsReplaced":  0,
+                        "trafficSignsRepaired":  0,
+                        "trafficSignalsInspected":  0,
+                        "streetLightFixturesRepaired":  0,
+                        "signalTimingsChanged":  0
+                    },
+                    {
+                        "month":  "11 - AUG",
+                        "roadwayMarkingsMiles":  0,
+                        "previousYearRoadwayMarkingsMiles":  9.95,
+                        "newTrafficSignsInstalled":  0,
+                        "trafficSignsReplaced":  0,
+                        "trafficSignsRepaired":  0,
+                        "trafficSignalsInspected":  0,
+                        "streetLightFixturesRepaired":  0,
+                        "signalTimingsChanged":  0
+                    },
+                    {
+                        "month":  "12 - SEP",
+                        "roadwayMarkingsMiles":  0,
+                        "previousYearRoadwayMarkingsMiles":  1.08,
+                        "newTrafficSignsInstalled":  0,
+                        "trafficSignsReplaced":  0,
+                        "trafficSignsRepaired":  0,
+                        "trafficSignalsInspected":  0,
+                        "streetLightFixturesRepaired":  0,
+                        "signalTimingsChanged":  0
+                    }
+                ]
+}

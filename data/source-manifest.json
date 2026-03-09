@@ -1,0 +1,99 @@
+﻿{
+    "portal_name":  "City of Montgomery Open Data Portal",
+    "portal_url":  "https://opendata.montgomeryal.gov/",
+    "datasets":  [
+                     {
+                         "local_file":  "montgomery_business.json",
+                         "dataset_name":  "Most Visited Locations",
+                         "source_url":  "https://opendata.montgomeryal.gov/datasets/dda20bc709e6408cbc7c39a083748d3b_0/about",
+                         "api_url":  "https://services7.arcgis.com/xNUwUjOJqYE54USz/arcgis/rest/services/Most_Visited_Locations/FeatureServer/0",
+                         "fields_used":  [
+                                             "Name",
+                                             "Category_Group",
+                                             "Category",
+                                             "Address",
+                                             "F__of_Visits",
+                                             "y",
+                                             "x"
+                                         ],
+                         "how_it_affects_scoring":  "Feeds business activity and business fit through tracked destinations, visit volume, and category diversity."
+                     },
+                     {
+                         "local_file":  "montgomery_permits.json",
+                         "dataset_name":  "Traffic Engineering Key Performance Indicators",
+                         "source_url":  "https://opendata.montgomeryal.gov/datasets/d3d91850fa6c4d85a5234b3f72fe2d2b_0/about",
+                         "api_url":  "https://services7.arcgis.com/xNUwUjOJqYE54USz/arcgis/rest/services/Traffic_Engineering_Key_Performance_Indicators/FeatureServer/0",
+                         "fields_used":  [
+                                             "Month",
+                                             "Miles_of_Roadway_Markings_Insta",
+                                             "Previous_Year___Miles_of_Roadwa",
+                                             "New_Traffic_Signs_Installed",
+                                             "Traffic_Signs_Repaired",
+                                             "Street_Light_Fixtures_Repaired"
+                                         ],
+                         "how_it_affects_scoring":  "Adds city-service momentum signals that feed the local growth side of the score."
+                     },
+                     {
+                         "local_file":  "montgomery_service_requests.json",
+                         "dataset_name":  "Received 311 Service Requests",
+                         "source_url":  "https://opendata.montgomeryal.gov/datasets/46a3ffb5bd244363a6f90bc17a37ea7e_0/about",
+                         "api_url":  "https://gis.montgomeryal.gov/server/rest/services/HostedDatasets/Received_311_Service_Request/MapServer/0",
+                         "fields_used":  [
+                                             "Request_ID",
+                                             "Create_Date",
+                                             "Department",
+                                             "Request_Type",
+                                             "Address",
+                                             "District",
+                                             "Status",
+                                             "Close_Date",
+                                             "Latitude",
+                                             "Longitude"
+                                         ],
+                         "how_it_affects_scoring":  "Open 311 service requests near this area. Lower is usually better because it can suggest less day-to-day friction around the location. This is one signal in the score, not the whole decision."
+                     },
+                     {
+                         "local_file":  "montgomery_nuisance.json",
+                         "dataset_name":  "Environmental Nuisance (Old)",
+                         "source_url":  "https://opendata.montgomeryal.gov/datasets/3cb0d131f2f54f15b92cda56fc0fde22_0/about",
+                         "api_url":  "https://services7.arcgis.com/xNUwUjOJqYE54USz/arcgis/rest/services/Environmental_Nuisance/FeatureServer/0",
+                         "fields_used":  [
+                                             "Offense_No",
+                                             "Address",
+                                             "Source_Date",
+                                             "Type"
+                                         ],
+                         "how_it_affects_scoring":  "Adds older nuisance context that helps explain local conditions around the area."
+                     },
+                     {
+                         "local_file":  "montgomery_health.json",
+                         "dataset_name":  "Food Scores",
+                         "source_url":  "https://opendata.montgomeryal.gov/datasets/e9c926feae0444cc88d83a378e7526b9_0/about",
+                         "api_url":  "https://services7.arcgis.com/xNUwUjOJqYE54USz/arcgis/rest/services/Food_Scoring/FeatureServer/0",
+                         "fields_used":  [
+                                             "Establishment",
+                                             "Address",
+                                             "Date",
+                                             "Score_1"
+                                         ],
+                         "how_it_affects_scoring":  "Improves local conditions and business fit through food inspection quality and food-serving density."
+                     },
+                     {
+                         "local_file":  "montgomery_parks.json",
+                         "dataset_name":  "Park and Trail",
+                         "source_url":  "https://opendata.montgomeryal.gov/datasets/3a030d87c47d490ca32e72a963a3d0c0_0/about",
+                         "api_url":  "https://services7.arcgis.com/xNUwUjOJqYE54USz/arcgis/rest/services/Park_and_Trail/FeatureServer/0",
+                         "fields_used":  [
+                                             "FACILITYID",
+                                             "FULLADDR",
+                                             "PARKURL",
+                                             "PLAYGROUND",
+                                             "RESTROOM",
+                                             "PICNIC",
+                                             "X",
+                                             "Y"
+                                         ],
+                         "how_it_affects_scoring":  "Adds amenity access and neighborhood quality signals into local growth and business fit."
+                     }
+                 ]
+}

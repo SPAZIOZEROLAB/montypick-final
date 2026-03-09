@@ -1,0 +1,334 @@
+﻿{
+    "reference_date":  "2026-02-26",
+    "methodology":  [
+                        "Scores are built from official City of Montgomery open data and recalculated for each business type.",
+                        "Business type changes the weight of customer movement, growth signals, local conditions, ease of operating, and business fit.",
+                        "MONTYPICK is a decision-support tool. It helps you compare areas more clearly, but it does not guarantee business success."
+                    ],
+    "areas":  {
+                  "west-montgomery":  {
+                                          "key":  "west-montgomery",
+                                          "name":  "West Montgomery",
+                                          "tag":  "Best on local conditions",
+                                          "story":  "West Montgomery stands out most on local conditions and ease of operating, while development growth is the main drag in the latest city data pull.",
+                                          "metrics":  {
+                                                          "businessActivity":  17,
+                                                          "developmentGrowth":  6,
+                                                          "safetyIndex":  95,
+                                                          "regulatoryFriction":  94,
+                                                          "commercialFit":  47
+                                                      },
+                                          "rawSignals":  {
+                                                             "poiCount":  6,
+                                                             "totalVisits":  413499,
+                                                             "averageFoodScore":  94,
+                                                             "foodCount":  20,
+                                                             "parksCount":  17,
+                                                             "parkAmenityScore":  46,
+                                                             "recentViolationCount":  404,
+                                                             "openViolationCount":  678,
+                                                             "recentNuisanceCount":  0,
+                                                             "topAnchor":  {
+                                                                               "name":  "HMMA",
+                                                                               "visits":  168842,
+                                                                               "category":  "Industrial"
+                                                                           }
+                                                         },
+                                          "trend":  [
+                                                        {
+                                                            "label":  "311 requests",
+                                                            "delta":  -377,
+                                                            "period":  "last 120 days vs prior 120",
+                                                            "detail":  "404 recent vs 781 prior"
+                                                        },
+                                                        {
+                                                            "label":  "Nuisance reports",
+                                                            "delta":  0,
+                                                            "period":  "last 120 days vs prior 120",
+                                                            "detail":  "0 recent vs 0 prior"
+                                                        },
+                                                        {
+                                                            "label":  "Food inspection score",
+                                                            "delta":  1.3,
+                                                            "period":  "recent average vs previous window",
+                                                            "detail":  "94 recent avg vs 92.7 prior"
+                                                        }
+                                                    ],
+                                          "validationNotes":  [
+                                                                  "Top visit anchor: HMMA (168842 visits)",
+                                                                  "3 recent service-request or nuisance samples retained for context",
+                                                                  "Category diversity: 6 venue groups"
+                                                              ]
+                                      },
+                  "downtown":  {
+                                   "key":  "downtown",
+                                   "name":  "Downtown",
+                                   "tag":  "Best on ease of operating",
+                                   "story":  "Downtown stands out most on ease of operating and local conditions, while business activity is the main drag in the latest city data pull.",
+                                   "metrics":  {
+                                                   "businessActivity":  8,
+                                                   "developmentGrowth":  14,
+                                                   "safetyIndex":  78,
+                                                   "regulatoryFriction":  89,
+                                                   "commercialFit":  22
+                                               },
+                                   "rawSignals":  {
+                                                      "poiCount":  6,
+                                                      "totalVisits":  448497,
+                                                      "averageFoodScore":  96,
+                                                      "foodCount":  138,
+                                                      "parksCount":  19,
+                                                      "parkAmenityScore":  27,
+                                                      "recentViolationCount":  984,
+                                                      "openViolationCount":  856,
+                                                      "recentNuisanceCount":  0,
+                                                      "topAnchor":  {
+                                                                        "name":  "Alabama State University",
+                                                                        "visits":  219095,
+                                                                        "category":  "Colleges, Universities, and Professional Schools"
+                                                                    }
+                                                  },
+                                   "trend":  [
+                                                 {
+                                                     "label":  "311 requests",
+                                                     "delta":  -425,
+                                                     "period":  "last 120 days vs prior 120",
+                                                     "detail":  "984 recent vs 1409 prior"
+                                                 },
+                                                 {
+                                                     "label":  "Nuisance reports",
+                                                     "delta":  0,
+                                                     "period":  "last 120 days vs prior 120",
+                                                     "detail":  "0 recent vs 0 prior"
+                                                 },
+                                                 {
+                                                     "label":  "Food inspection score",
+                                                     "delta":  0.2,
+                                                     "period":  "recent average vs previous window",
+                                                     "detail":  "96.3 recent avg vs 96.1 prior"
+                                                 }
+                                             ],
+                                   "validationNotes":  [
+                                                           "Top visit anchor: Alabama State University (219095 visits)",
+                                                           "3 recent service-request or nuisance samples retained for context",
+                                                           "Category diversity: 4 venue groups"
+                                                       ]
+                               },
+                  "midtown":  {
+                                  "key":  "midtown",
+                                  "name":  "Midtown",
+                                  "tag":  "Best on business activity",
+                                  "story":  "Midtown stands out most on business activity and development growth, while ease of operating is the main drag in the latest city data pull.",
+                                  "metrics":  {
+                                                  "businessActivity":  100,
+                                                  "developmentGrowth":  100,
+                                                  "safetyIndex":  30,
+                                                  "regulatoryFriction":  0,
+                                                  "commercialFit":  100
+                                              },
+                                  "rawSignals":  {
+                                                     "poiCount":  48,
+                                                     "totalVisits":  4311991,
+                                                     "averageFoodScore":  95,
+                                                     "foodCount":  885,
+                                                     "parksCount":  31,
+                                                     "parkAmenityScore":  77,
+                                                     "recentViolationCount":  2533,
+                                                     "openViolationCount":  4361,
+                                                     "recentNuisanceCount":  0,
+                                                     "topAnchor":  {
+                                                                       "name":  "Midtown Plaza",
+                                                                       "visits":  368484,
+                                                                       "category":  "Community Shopping Centers"
+                                                                   }
+                                                 },
+                                  "trend":  [
+                                                {
+                                                    "label":  "311 requests",
+                                                    "delta":  -2294,
+                                                    "period":  "last 120 days vs prior 120",
+                                                    "detail":  "2533 recent vs 4827 prior"
+                                                },
+                                                {
+                                                    "label":  "Nuisance reports",
+                                                    "delta":  0,
+                                                    "period":  "last 120 days vs prior 120",
+                                                    "detail":  "0 recent vs 0 prior"
+                                                },
+                                                {
+                                                    "label":  "Food inspection score",
+                                                    "delta":  -0.9,
+                                                    "period":  "recent average vs previous window",
+                                                    "detail":  "94.2 recent avg vs 95.1 prior"
+                                                }
+                                            ],
+                                  "validationNotes":  [
+                                                          "Top visit anchor: Midtown Plaza (368484 visits)",
+                                                          "3 recent service-request or nuisance samples retained for context",
+                                                          "Category diversity: 10 venue groups"
+                                                      ]
+                              },
+                  "eastchase":  {
+                                    "key":  "eastchase",
+                                    "name":  "EastChase",
+                                    "tag":  "Best on business activity",
+                                    "story":  "EastChase stands out most on business activity and ease of operating, while local conditions is the main drag in the latest city data pull.",
+                                    "metrics":  {
+                                                    "businessActivity":  72,
+                                                    "developmentGrowth":  18,
+                                                    "safetyIndex":  0,
+                                                    "regulatoryFriction":  69,
+                                                    "commercialFit":  41
+                                                },
+                                    "rawSignals":  {
+                                                       "poiCount":  32,
+                                                       "totalVisits":  2957101,
+                                                       "averageFoodScore":  95.5,
+                                                       "foodCount":  191,
+                                                       "parksCount":  9,
+                                                       "parkAmenityScore":  26,
+                                                       "recentViolationCount":  3493,
+                                                       "openViolationCount":  1468,
+                                                       "recentNuisanceCount":  0,
+                                                       "topAnchor":  {
+                                                                         "name":  "The Shoppes at Eastchase",
+                                                                         "visits":  479006,
+                                                                         "category":  "Power Centers"
+                                                                     }
+                                                   },
+                                    "trend":  [
+                                                  {
+                                                      "label":  "311 requests",
+                                                      "delta":  -1,
+                                                      "period":  "last 120 days vs prior 120",
+                                                      "detail":  "3493 recent vs 3494 prior"
+                                                  },
+                                                  {
+                                                      "label":  "Nuisance reports",
+                                                      "delta":  0,
+                                                      "period":  "last 120 days vs prior 120",
+                                                      "detail":  "0 recent vs 0 prior"
+                                                  },
+                                                  {
+                                                      "label":  "Food inspection score",
+                                                      "delta":  0.9,
+                                                      "period":  "recent average vs previous window",
+                                                      "detail":  "96.1 recent avg vs 95.2 prior"
+                                                  }
+                                              ],
+                                    "validationNotes":  [
+                                                            "Top visit anchor: The Shoppes at Eastchase (479006 visits)",
+                                                            "3 recent service-request or nuisance samples retained for context",
+                                                            "Category diversity: 9 venue groups"
+                                                        ]
+                                },
+                  "cloverdale":  {
+                                     "key":  "cloverdale",
+                                     "name":  "Cloverdale",
+                                     "tag":  "Best on local conditions",
+                                     "story":  "Cloverdale stands out most on local conditions and ease of operating, while business activity is the main drag in the latest city data pull.",
+                                     "metrics":  {
+                                                     "businessActivity":  4,
+                                                     "developmentGrowth":  6,
+                                                     "safetyIndex":  86,
+                                                     "regulatoryFriction":  84,
+                                                     "commercialFit":  22
+                                                 },
+                                     "rawSignals":  {
+                                                        "poiCount":  4,
+                                                        "totalVisits":  217132,
+                                                        "averageFoodScore":  94.5,
+                                                        "foodCount":  53,
+                                                        "parksCount":  15,
+                                                        "parkAmenityScore":  32,
+                                                        "recentViolationCount":  700,
+                                                        "openViolationCount":  1091,
+                                                        "recentNuisanceCount":  0,
+                                                        "topAnchor":  {
+                                                                          "name":  "Baptist Medical Center",
+                                                                          "visits":  105321,
+                                                                          "category":  "General Medical Centers and Hospitals"
+                                                                      }
+                                                    },
+                                     "trend":  [
+                                                   {
+                                                       "label":  "311 requests",
+                                                       "delta":  -461,
+                                                       "period":  "last 120 days vs prior 120",
+                                                       "detail":  "700 recent vs 1161 prior"
+                                                   },
+                                                   {
+                                                       "label":  "Nuisance reports",
+                                                       "delta":  0,
+                                                       "period":  "last 120 days vs prior 120",
+                                                       "detail":  "0 recent vs 0 prior"
+                                                   },
+                                                   {
+                                                       "label":  "Food inspection score",
+                                                       "delta":  -1.7,
+                                                       "period":  "recent average vs previous window",
+                                                       "detail":  "93.2 recent avg vs 94.9 prior"
+                                                   }
+                                               ],
+                                     "validationNotes":  [
+                                                             "Top visit anchor: Baptist Medical Center (105321 visits)",
+                                                             "3 recent service-request or nuisance samples retained for context",
+                                                             "Category diversity: 4 venue groups"
+                                                         ]
+                                 },
+                  "garden-district":  {
+                                          "key":  "garden-district",
+                                          "name":  "Garden District",
+                                          "tag":  "Best on local conditions",
+                                          "story":  "Garden District stands out most on local conditions and ease of operating, while business fit is the main drag in the latest city data pull.",
+                                          "metrics":  {
+                                                          "businessActivity":  0,
+                                                          "developmentGrowth":  0,
+                                                          "safetyIndex":  100,
+                                                          "regulatoryFriction":  100,
+                                                          "commercialFit":  0
+                                                      },
+                                          "rawSignals":  {
+                                                             "poiCount":  4,
+                                                             "totalVisits":  258735,
+                                                             "averageFoodScore":  95.1,
+                                                             "foodCount":  50,
+                                                             "parksCount":  6,
+                                                             "parkAmenityScore":  13,
+                                                             "recentViolationCount":  260,
+                                                             "openViolationCount":  439,
+                                                             "recentNuisanceCount":  0,
+                                                             "topAnchor":  {
+                                                                               "name":  "Capitol Plaza",
+                                                                               "visits":  93462,
+                                                                               "category":  "Strip/Convenience"
+                                                                           }
+                                                         },
+                                          "trend":  [
+                                                        {
+                                                            "label":  "311 requests",
+                                                            "delta":  -192,
+                                                            "period":  "last 120 days vs prior 120",
+                                                            "detail":  "260 recent vs 452 prior"
+                                                        },
+                                                        {
+                                                            "label":  "Nuisance reports",
+                                                            "delta":  0,
+                                                            "period":  "last 120 days vs prior 120",
+                                                            "detail":  "0 recent vs 0 prior"
+                                                        },
+                                                        {
+                                                            "label":  "Food inspection score",
+                                                            "delta":  -0.4,
+                                                            "period":  "recent average vs previous window",
+                                                            "detail":  "94.7 recent avg vs 95.1 prior"
+                                                        }
+                                                    ],
+                                          "validationNotes":  [
+                                                                  "Top visit anchor: Capitol Plaza (93462 visits)",
+                                                                  "3 recent service-request or nuisance samples retained for context",
+                                                                  "Category diversity: 3 venue groups"
+                                                              ]
+                                      }
+              }
+}

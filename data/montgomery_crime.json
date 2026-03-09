@@ -1,0 +1,11 @@
+﻿{
+    "dataset_name":  "Crime dataset not provided in current workspace",
+    "source_url":  "https://opendata.montgomeryal.gov/",
+    "fields_used":  [
+
+                    ],
+    "how_it_affects_scoring":  "Placeholder only. Safety is computed from code violations, nuisance cases, and food inspections because no crime or 911 export was attached.",
+    "records":  [
+
+                ]
+}
